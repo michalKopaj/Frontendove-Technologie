@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # tennis-vue
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -42,3 +43,6 @@ npm run build
 ```sh
 npm run lint
 ```
+=======
+# Frontendove-Technologie
+>>>>>>> db4bac5fd604e939c1640a0795a79d330533d564
