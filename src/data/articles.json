@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "category_id": 1,
+    "title": "Súboj generácií: Alcaraz a Sinner prepisujú dejiny tenisu",
+    "slug": "suboj-generacii-alcaraz-sinner",
+    "published_at": "2026-11-28",
+    "perex": "Dvaja hráči narodení v novom tisícročí ovládli vrchol mužského tenisu a ich vzájomné súboje sa stali najsledovanejšími zápasmi celého okruhu.",
+    "content": [
+      "Carlos Alcaraz a Jannik Sinner predstavujú novú éru mužského tenisu. Po rokoch, počas ktorých dominovala takzvaná veľká trojka v zložení Federer, Nadal a Djokovič, sa na vrchole rebríčka usadili dvaja hráči narodení v novom tisícročí. Ich vzájomné súboje sa rýchlo stali najsledovanejšími zápasmi celého okruhu a fanúšikovia v nich vidia predzvesť ďalšieho veľkého obdobia tenisu.",
+      "Alcaraz je hráč s mimoriadnou všestrannosťou. Dokáže zahrať silný úder z oboch strán, vyniká pri sieti a jeho skrátené údery patria k najlepším v histórii. Jeho hra pôsobí explozívne a divácky atraktívne, pretože sa nebojí riskovať ani v najdôležitejších momentoch zápasu. Práve táto odvaha z neho robí jedného z najobľúbenejších hráčov súčasnosti.",
+      "Sinner naopak stavia svoju hru na neuveriteľnej presnosti a vyrovnanosti. Jeho údery zo základnej čiary patria k najtvrdším a zároveň najpresnejším na celom okruhu. Tam, kde Alcaraz hľadá kreativitu a prekvapenie, Sinner spolieha na disciplínu a takmer chirurgickú presnosť. Pôsobí chladnokrvne aj v momentoch, keď iní hráči podliehajú nervozite.",
+      "Práve kontrast týchto dvoch štýlov robí ich rivalitu výnimočnou. Každý ich zápas je súbojom dvoch odlišných filozofií tenisu, kde proti sebe stojí inštinkt a poriadok, riziko a istota. Diváci tak nikdy nevedia, čo presne uvidia, a to je presne to, čo robí tenis nádherným.",
+      "Obaja hráči sú navyše mimoriadne mladí, čo znamená, že ich najlepšie roky možno ešte len prídu. Ak si udržia zdravie a motiváciu, tenis sa môže tešiť na jednu z najväčších rivalít vo svojej histórii, ktorá môže definovať celé nasledujúce desaťročie."
+    ],
+    "image": null,
+    "author": "TennisZone"
+  },
+  {
+    "id": 2,
+    "category_id": 3,
+    "title": "Roland Garros: prečo je antuka najťažším povrchom",
+    "slug": "roland-garros-preco-je-antuka-najtazsia",
+    "published_at": "2026-11-20",
+    "perex": "Pomalá antuka v Paríži preverí nielen údery, ale aj fyzickú a psychickú odolnosť hráčov ako žiadny iný povrch.",
+    "content": [
+      "Roland Garros je jediný Grand Slam, ktorý sa hrá na antuke, a práve preto je medzi hráčmi povestný svojou náročnosťou. Antuka je najpomalší povrch v profesionálnom tenise, čo znamená, že lopta po dopade stráca rýchlosť a vyskakuje vyššie. Body sa tým predlžujú a hráči musia odohrať oveľa viac úderov, kým získajú jeden jediný fiftín.",
+      "Pomalý povrch odmeňuje trpezlivosť a fyzickú pripravenosť. Zápasy na antuke patria k najdlhším v celom tenisovom kalendári a nezriedka trvajú aj viac ako štyri hodiny. Hráč preto musí mať nielen kvalitné údery, ale aj výnimočnú vytrvalosť, schopnosť koncentrácie a odolnosť voči únave.",
+      "Špecifický je aj pohyb po antuke. Hráči sa po nej kĺžu, čo si vyžaduje úplne odlišnú techniku ako pohyb po tvrdom povrchu alebo tráve.",
+      "Antuka navyše kladie veľký dôraz na taktiku a prácu s rotáciou.",
+      "Práve preto je víťazstvo v Paríži považované za jeden z najťažších výkonov v celom športe."
+    ],
+    "image": null,
+    "author": "TennisZone"
+  },
+  {
+    "id": 3,
+    "category_id": 1,
+    "title": "Novak Djokovič a jeho miesto v histórii tenisu",
+    "slug": "novak-djokovic-miesto-v-historii",
+    "published_at": "2026-11-12",
+    "perex": "Srbský šampión prepísal takmer všetky dôležité rekordy a otvoril debatu o tom, kto je najväčším hráčom všetkých čias.",
+    "content": [
+      "Novak Djokovič patrí medzi najúspešnejších tenistov v histórii a jeho meno sa pravidelne objavuje v diskusiách o tom, kto je najväčším hráčom všetkých čias.",
+      "Jeho najväčšou zbraňou je univerzálnosť. Djokovič nemá výrazne slabú stránku.",
+      "Okrem techniky ho odlišuje aj výnimočná psychická sila.",
+      "Djokovičova dlhovekosť je ďalším dôvodom jeho úspechu.",
+      "Bez ohľadu na to, ako dopadne debata o najväčšom hráčovi všetkých čias, je isté, že Djokovič zanechal v tenise nezmazateľnú stopu."
+    ],
+    "image": null,
+    "author": "TennisZone"
+  },
+  {
+    "id": 4,
+    "category_id": 3,
+    "title": "Wimbledon: tradícia, tráva a biele oblečenie",
+    "slug": "wimbledon-tradicia-trava-biele-oblecenie",
+    "published_at": "2026-11-05",
+    "perex": "Najstarší a najprestížnejší tenisový turnaj sveta si dodnes zachováva atmosféru, akú nemá žiadne iné podujatie.",
+    "content": [
+      "Wimbledon je najstarší tenisový turnaj na svete a zároveň jediný Grand Slam, ktorý sa stále hrá na tráve.",
+      "Tráva je najrýchlejší povrch v tenise.",
+      "Wimbledon je známy aj svojimi prísnymi pravidlami a tradíciami.",
+      "K turnaju neodmysliteľne patria aj ďalšie symboly."
+    ],
+    "image": null,
+    "author": "TennisZone"
+  },
+  {
+    "id": 5,
+    "category_id": 2,
+    "title": "Vzostup ženského tenisu: Swiatek, Sabalenka a nová generácia",
+    "slug": "vzostup-zenskeho-tenisu-nova-generacia",
+    "published_at": "2026-10-29",
+    "perex": "Ženský okruh prežíva jedno z najvyrovnanejších období svojej histórie.",
+    "content": [
+      "Ženský tenis prežíva v posledných sezónach mimoriadne zaujímavé obdobie.",
+      "Na čele tejto generácie stoja Iga Swiatek a Aryna Sabalenka.",
+      "K špičke sa však rýchlo prebojovali aj mladšie hráčky.",
+      "Táto rozmanitosť štýlov robí každý veľký turnaj nepredvídateľným.",
+      "Ženský tenis tak dnes ponúka jednu z najvyrovnanejších súťaží v celom športe."
+    ],
+    "image": null,
+    "author": "TennisZone"
+  },
+  {
+    "id": 6,
+    "category_id": 1,
+    "title": "Masters 1000: rebrík k svetovej špičke",
+    "slug": "masters-1000-rebrik-k-svetovej-spicke",
+    "published_at": "2026-10-20",
+    "perex": "Deväť turnajov najvyššej kategórie pod úrovňou Grand Slamov rozhoduje o rebríčku.",
+    "content": [
+      "Séria turnajov Masters 1000 predstavuje najvyššiu kategóriu mužského tenisu.",
+      "Názov série je odvodený od počtu bodov, ktoré získava víťaz.",
+      "Masters 1000 sa hrajú na rôznych povrchoch a v rôznych častiach sveta.",
+      "Pre hráčov majú tieto turnaje aj psychologický význam.",
+      "Sledovanie série Masters 1000 počas roka tak ponúka jasný obraz o forme hráčov."
+    ],
+    "image": null,
+    "author": "TennisZone"
+  }
+]

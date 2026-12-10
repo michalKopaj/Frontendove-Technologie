@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "ATP",
+    "slug": "atp",
+    "description": "Mužský profesionálny tenis"
+  },
+  {
+    "id": 2,
+    "name": "WTA",
+    "slug": "wta",
+    "description": "Ženský profesionálny tenis"
+  },
+  {
+    "id": 3,
+    "name": "Grand Slam",
+    "slug": "grand-slam",
+    "description": "Štyri najprestížnejšie turnaje sezóny"
+  },
+  {
+    "id": 4,
+    "name": "Davis Cup",
+    "slug": "davis-cup",
+    "description": "Tímová súťaž národných reprezentácií"
+  }
+]
