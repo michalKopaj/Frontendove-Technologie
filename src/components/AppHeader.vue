@@ -1,5 +1,4 @@
 <script setup>
-import { ref, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
 </script>
 <template>
@@ -10,6 +9,7 @@ import { RouterLink, useRoute } from "vue-router";
       </RouterLink>
       <nav class="nav">
         <RouterLink :to="{name: 'home'}">Domov</RouterLink>
+        <RouterLink :to="{name:'players'}">Hraci</RouterLink>
       </nav>
     </div> 
   </header>   
