@@ -1,11 +1,9 @@
 <script setup>
-import {computed} from 'vue'
 import {RouterLink} from 'vue-router'
-import {usePlayersStore} from '@/stores/players'
-import { useTournamentsStore } from '@/stores/tournaments';
-import { useArticlesStore } from '@/stores/articles'
-import SectionHeader from '@/components/sectionHeader.vue'
-import StatTile from '@/components/StatTile.vue'
+import {usePlayersStore} from '../stores/players'
+import { useTournamentsStore } from '../stores/tournaments';
+import { useArticlesStore } from '../stores/articles'
+import StatTile from '@/components/StatBox.vue'
 import PlayerCard from '@/components/PlayerCard.vue'
 
 const playerStore = usePlayerStore()

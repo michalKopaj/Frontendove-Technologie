@@ -1,6 +1,6 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
-
+import 'bootswatch/dist/cerulean/bootstrap.min.css'
 import App from './App.vue'
 import router from './router'
 
