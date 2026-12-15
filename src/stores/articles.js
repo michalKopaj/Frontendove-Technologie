@@ -15,5 +15,9 @@ export const useArticleStore = defineStore('articleStore', () => {
     function getArticle(slug) {
         return articles.value.find((article) => article.slug === slug)
   }
-  return { articles, categories, articleCount, latestArticles, getArticle}
+  function getCategoryName(categoryId) {
+    const category = categories.value.find((category) => category.id === categoryId)
+    return category ? category.name : ''
+  }
+  return { articles, categories, articleCount, latestArticles, getArticle,getCategoryName}
 })

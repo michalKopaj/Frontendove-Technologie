@@ -24,6 +24,18 @@ const router = createRouter({
       component: () => import("@/views/NotFoundView.vue"),
       meta: { title: "Stranka neexistuje" },
     },
+    {path:"/clanky",
+      name:"articles",
+      component:()=> import('../views/ArticlesView.vue')
+
+
+    },
+    {path:"/clanky/:slug",
+     name:"article",
+     component:()=> import('../views/ArticleView.vue'),
+     props:true
+
+    },
   ],
 });
 
