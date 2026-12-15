@@ -1,18 +1,9 @@
 <script setup>
-import {computed} from 'vue'
 import {RouterLink} from 'vue-router'
-<<<<<<< Updated upstream
-import {usePlayersStore} from '@/stores/players'
-import { useTournamentsStore } from '@/stores/tournaments';
-import { useArticlesStore } from '@/stores/articles'
-import SectionHeader from '@/components/sectionHeader.vue'
-import StatTile from '@/components/StatTile.vue'
-=======
 import {usePlayerStore} from '../stores/players'
 import { useTournamentStore } from '../stores/tournaments';
 import { useArticleStore } from '../stores/articles'
 import StatBox from '@/components/StatBox.vue'
->>>>>>> Stashed changes
 import PlayerCard from '@/components/PlayerCard.vue'
 
 const playerStore = usePlayerStore()

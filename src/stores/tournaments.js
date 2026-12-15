@@ -1,6 +1,6 @@
 import {defineStore} from 'pinia'
 import {ref,computed} from 'vue'
-import tournamentsData from '@/data/tournamets.json'
+import tournamentsData from '@/data/tournaments.json'
 
 export const useTournamentStore =defineStore('torunamentStore',()=>{
 

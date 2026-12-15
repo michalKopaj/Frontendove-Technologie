@@ -6,7 +6,7 @@ const router = createRouter({
   routes: [{
       path:'/hraci',
       name:'players',
-      component:()=>import('@/views/PlayerView.vue'),
+      component:()=>import('@/views/PlayersView.vue'),
       meta:{title:'Hraci'}
     },
     {path:'/hraci/:slug',
@@ -14,9 +14,9 @@ const router = createRouter({
       component:() =>import('../views/PlayerView.vue'),
       props:true
     },
-    { path: "/", 
-      name: "home", 
-      component:() =>import('../views/HomeView.vue'), 
+    { path: '/', 
+      name: 'home', 
+      component: HomeView, 
       meta: { title: "Domov" } },
     {
       path: "/:pathMatch(.*)*",
