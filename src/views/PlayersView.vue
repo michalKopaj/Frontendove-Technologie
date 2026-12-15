@@ -1,6 +1,5 @@
 <script setup>
 import { usePlayersStore } from '@/stores/players'
-import SectionHeader from '@/components/SectionHeader.vue'
 import PlayerCard from '@/components/PlayerCard.vue'
 
 const playersStore = usePlayersStore()
@@ -9,7 +8,7 @@ const playersStore = usePlayersStore()
 <template>
     <h1>hraci</h1>
     <SectionHeader/>
-    <div class="grid-4">
+    <div class="row g-3">
         <PlayerCard v-for="player in playersStore.sortedByRanking"
         :key="player.id"
         :player="player"/>

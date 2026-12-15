@@ -10,10 +10,12 @@ const winRate = computed(() => {
 })
 </script>
 <template>
-  <RouterLink :to="{ name: 'player', params: { slug: player.slug } }" class="card player-card">
-    <span class="player-card__rank">{{ player.tour }} #{{ player.ranking }}</span>
-    <h3>{{ player.name }}</h3>
-    <p class="muted">{{ player.country }}</p>
-    <p>Tituly: <strong>{{ player.titles }}</strong> · Výhry: <strong>{{ winRate }} %</strong></p>
+  <RouterLink :to="{ name: 'player', params: { slug: player.slug } }" class="card h-100 text-center text-decoration-none">
+    <div class="card-body">
+        <span class="badge rounded-pill bg-primary-subtle text-info">{{ player.tour }} #{{ player.ranking }}</span>
+        <h3 class="card-title text-dark mb-0">{{ player.name }}</h3>
+        <p class="text-muted">{{ player.country }}</p>
+        <p class="small mb-0">Tituly: <strong>{{ player.titles }}</strong> · Výhry: <strong>{{ winRate }} %</strong></p>
+    </div>
   </RouterLink>
 </template>
