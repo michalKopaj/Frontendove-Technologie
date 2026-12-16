@@ -36,6 +36,13 @@ const router = createRouter({
      props:true
 
     },
+    {path:'turnaje',
+      name:'tournaments',
+      component:()=> import('../views/TournamentsView.vue')
+
+
+
+    },
   ],
 });
 

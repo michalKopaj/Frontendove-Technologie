@@ -4,7 +4,9 @@ import playersData from '../data/players.json'
 
 export const usePlayerStore = defineStore('playerStore', () => {
      const players = ref(playersData)
+    
      const playerCount = computed(() => players.value.length)
+     const topPlayers = computed(() => players.value.filter((player) => player.ranking <= 2))
 
      const countries = computed(() => {
         const list = []
@@ -18,5 +20,5 @@ export const usePlayerStore = defineStore('playerStore', () => {
   function getPlayer(slug) {
     return players.value.find((player) => player.slug === slug)
   }
-  return { players, playerCount, countries, getPlayer}
+  return { players, playerCount, topPlayers,countries, getPlayer}
 })

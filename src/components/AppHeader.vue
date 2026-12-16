@@ -12,7 +12,7 @@ import { RouterLink } from 'vue-router'
       <div class="navbar-nav flex-row flex-wrap gap-1">
         <RouterLink :to="{ name: 'home' }" class="nav-link px-3" active-class="active">Domov</RouterLink>
         <RouterLink :to="{ name: 'players' }" class="nav-link px-3" active-class="active">Hraci</RouterLink>
-        <RouterLink :to="{ name: 'articles' }" class="nav-link px-3" active-class="active">Turnaje</RouterLink>
+        <RouterLink :to="{ name: 'tournaments' }" class="nav-link px-3" active-class="active">Turnaje</RouterLink>
         <RouterLink :to="{ name: 'articles' }" class="nav-link px-3" active-class="active">Články</RouterLink>
       </div>
     </div>

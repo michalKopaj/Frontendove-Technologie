@@ -6,7 +6,7 @@ import { useArticleStore } from '../stores/articles'
 import StatBox from '@/components/StatBox.vue'
 import PlayerCard from '@/components/PlayerCard.vue'
 import ArticleCard from '@/components/ArticleCard.vue'
-
+import TournamentCard from '@/components/TournamentCard.vue'
 const playerStore = usePlayerStore()
 const tournamentStore = useTournamentStore()
 const articleStore = useArticleStore()
