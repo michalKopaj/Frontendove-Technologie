@@ -1,11 +1,13 @@
-<<<<<<< HEAD
 # tennis-vue
 
 This template should help get you started developing with Vue 3 in Vite.
+## Technológie
 
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vue 3 (Composition API, `<script setup>`)
+- Vue Router (hash history kvôli GitHub Pages)
+- Pinia (state management)
+- Bootstrap 5 (téma Bootswatch Cerulean)
+- localStorage (správy z kontaktu a tmavý režim)
 
 ## Recommended Browser Setup
 
@@ -16,33 +18,33 @@ This template should help get you started developing with Vue 3 in Vite.
   - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
   - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
 
-## Customize configuration
+## Admin – správy od používateľov
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Používateľ na stránke **Kontakt** vidí iba formulár. Po odoslaní dostane potvrdenie a správa sa uloží do Pinia store a do localStorage.
 
-## Project Setup
+Odoslané správy vidí len admin. Stačí k adrese kontaktu pridať `?user=1`:
+
+- používateľ: https://michalkopaj.github.io/Frontendove-Technologie/#/kontakt
+- admin: https://michalkopaj.github.io/Frontendove-Technologie/#/kontakt?user=1
+
+V admin pohľade je zoznam všetkých správ, ich počet a tlačidlo na vymazanie.
+
+> Ide o simuláciu admina (projekt nemá backend ani prihlasovanie). Správy sú uložené v localStorage, takže admin vidí len správy odoslané z rovnakého prehliadača.
+
+
+## Spustenie projektu
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+Build pre produkciu:
 
 ```sh
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+## Autor
 
-```sh
-npm run lint
-```
-=======
-# Frontendove-Technologie
->>>>>>> db4bac5fd604e939c1640a0795a79d330533d564
+Michal Kopaj

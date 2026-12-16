@@ -31,7 +31,7 @@ function goBack()
              <div class="card-body p-4">
                 <span class="badge text-bg-info">{{player.tour}}</span>
                 <h1 class="mt-2 mb-1">{{player.name}}</h1>
-                <p class="text-muted">{{player.country}} narodeny {{ new Date(player.birth_date).toLocaleDateString('sk-SK') }}</p>
+                <p class="text-muted">{{player.country}} narodený {{ new Date(player.birth_date).toLocaleDateString('sk-SK') }}</p>
                 <p class="mb-0">{{ player.bio }}</p>
              </div>
          </div>
@@ -42,6 +42,6 @@ function goBack()
             <div class="col-6 col-md-3"><StatBox label="Úspešnosť" :value="winRate + ' %'" /></div>
       </div>
     </div>
-    <p v-else class="alert alert-warning">takyto hrac neexistuje</p>
+    <p v-else class="alert alert-warning">takýto hráč neexistuje</p>
     </div>
 </template>
