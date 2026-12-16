@@ -18,8 +18,8 @@ const articleStore = useArticleStore()
         <div class="container py-5">
             <p class="text-uppercase small fw-bold mb-1">Tenisovy magazin</p>
             <h1 class="display-5 fw-bold">Všetko zo sveta tenisu na jedno kurte</h1>
-            <p class="lead">hraci,turnaje sezony a clanky o ATP WTA aj Grand slamoch</p>
-            <RouterLink :to="{ name: 'players' }" class="btn btn-light btn-lg">Rebricek hracov</RouterLink>
+            <p class="lead">Hráči,turnaje sezóny a članky o ATP WTA aj Grand slamoch</p>
+            <RouterLink :to="{ name: 'players' }" class="tz-btn">Rebriček hráčov</RouterLink>
         </div>
     </section>
 

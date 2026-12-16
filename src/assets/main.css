@@ -1,8 +1,12 @@
 :root {
   --bs-heading-color: #033c73;
   --bs-body-font-family: 'Inter', system-ui, sans-serif;
-  --tz-ball: #cdeb3b;
 }
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+}
+
 body {
   background: linear-gradient(180deg, #eaf0f9 0%, #ffffff 400px);
 }
@@ -83,4 +87,22 @@ a.card:hover {
 .tz-pills a.router-link-active {
   background: #2fa4e7;
   color: #fff;
+}
+.tz-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.6rem;
+  border: 1px solid #c9d1dd;
+  border-radius: 50rem;
+  background: rgba(255, 255, 255, 0.6);
+  color: #1f2a3c;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.tz-btn:hover {
+  background: #fff;
+  border-color: #2fa4e7;
+  color: #033c73;
 }
