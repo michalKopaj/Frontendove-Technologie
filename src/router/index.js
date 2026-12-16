@@ -1,13 +1,12 @@
-import { createRouter, createWebHistory } from "vue-router";
+import { createRouter, createWebHashHistory } from "vue-router";
 import HomeView from "../views/HomeView.vue";
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   routes: [{
       path:'/hraci',
       name:'players',
       component:()=>import('@/views/PlayersView.vue'),
-      meta:{title:'Hraci'}
     },
     {path:'/hraci/:slug',
       name:'player',
@@ -16,13 +15,12 @@ const router = createRouter({
     },
     { path: '/', 
       name: 'home', 
-      component: HomeView, 
-      meta: { title: "Domov" } },
+      component: HomeView
+    },
     {
       path: "/:pathMatch(.*)*",
       name: "not-found",
       component: () => import("@/views/NotFoundView.vue"),
-      meta: { title: "Stranka neexistuje" },
     },
     {path:"/clanky",
       name:"articles",
@@ -40,6 +38,12 @@ const router = createRouter({
       name:'tournaments',
       component:()=> import('../views/TournamentsView.vue')
 
+
+
+    },
+    {path: "/kontakt", 
+      name: "contact", 
+      component: () => import("../views/ContactView.vue") 
 
 
     },

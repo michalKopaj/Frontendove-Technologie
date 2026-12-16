@@ -1,0 +1,86 @@
+:root {
+  --bs-heading-color: #033c73;
+  --bs-body-font-family: 'Inter', system-ui, sans-serif;
+  --tz-ball: #cdeb3b;
+}
+body {
+  background: linear-gradient(180deg, #eaf0f9 0%, #ffffff 400px);
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.tz-nav {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #dde3ee;
+  border-radius: 50rem;
+  box-shadow: 0 4px 20px rgba(3, 60, 115, 0.08);
+}
+
+.tz-brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #033c73;
+  text-decoration: none;
+}
+
+.tz-pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background: #eef2f8;
+  border: 1px solid #dde3ee;
+  border-radius: 50rem;
+}
+
+.tz-pills a {
+  padding: 0.4rem 1.1rem;
+  border-radius: 50rem;
+  color: #555;
+  text-decoration: none;
+}
+
+.tz-pills a:hover {
+  color: #033c73;
+}
+
+.tz-pills a.router-link-active {
+  background: #2fa4e7;
+  color: #fff;
+}
+
+.logo-ball {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--tz-ball);
+}
+
+a.card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  margin: 0 auto;
+  border: 3px solid var(--bs-primary);
+  border-radius: 50%;
+  background: var(--bs-info);
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.tz-pills a.active,
+.tz-pills a.router-link-active {
+  background: #2fa4e7;
+  color: #fff;
+}
