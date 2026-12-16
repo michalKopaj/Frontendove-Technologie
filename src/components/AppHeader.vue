@@ -16,6 +16,7 @@ import { RouterLink } from 'vue-router'
           <RouterLink :to="{ name: 'articles' }"  active-class="active">Články</RouterLink>
           <RouterLink :to="{ name: 'contact' }"  active-class="active">Kontakt</RouterLink>
         </div>
+        
       </nav>
   </header>
 </template>

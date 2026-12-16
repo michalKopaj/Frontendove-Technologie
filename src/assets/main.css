@@ -106,3 +106,8 @@ a.card:hover {
   border-color: #2fa4e7;
   color: #033c73;
 }
+.tz-footer {
+  background: #dbeaf8;
+  border-top: 1px solid #dde3ee;
+  color: #033c73;
+}

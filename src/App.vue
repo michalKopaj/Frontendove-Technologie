@@ -6,7 +6,7 @@ import AppFooter from "@/components/AppFooter.vue";
 
 <template>
   <AppHeader/>
-    <main class="container page">
+    <main class="flex-grow-1">
       <RouterView />
     </main>
     <AppFooter />   
