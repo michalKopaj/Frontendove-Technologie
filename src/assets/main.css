@@ -6,7 +6,6 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Montserrat', sans-serif;
   font-weight: 400;
 }
-
 body {
   background: linear-gradient(180deg, #eaf0f9 0%, #ffffff 400px);
 }
@@ -57,31 +56,8 @@ body {
   color: #fff;
 }
 
-.logo-ball {
-  display: inline-block;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: var(--tz-ball);
-}
-
 a.card:hover {
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
-}
-
-.avatar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 68px;
-  height: 68px;
-  margin: 0 auto;
-  border: 3px solid var(--bs-primary);
-  border-radius: 50%;
-  background: var(--bs-info);
-  color: #fff;
-  font-size: 1.4rem;
-  font-weight: 700;
 }
 .tz-pills a.active,
 .tz-pills a.router-link-active {
@@ -110,4 +86,70 @@ a.card:hover {
   background: #dbeaf8;
   border-top: 1px solid #dde3ee;
   color: #033c73;
+}
+.tz-theme {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #dde3ee;
+  border-radius: 50%;
+  background: #eef2f8;
+  color: #333;
+}
+
+.tz-theme svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+[data-bs-theme="dark"] {
+  --bs-heading-color: #a9d4ff;
+}
+
+[data-bs-theme="dark"] body {
+  background: linear-gradient(180deg, #23262b 0%, #1a1c1f 400px);
+}
+
+[data-bs-theme="dark"] .tz-nav {
+  background: rgba(40, 43, 48, 0.85);
+  border-color: #363a40;
+}
+
+[data-bs-theme="dark"] .tz-pills,
+[data-bs-theme="dark"] .tz-theme {
+  background: #2c2f34;
+  border-color: #363a40;
+  color: #e4e6ea;
+}
+
+[data-bs-theme="dark"] .tz-pills a {
+  color: #c9ced6;
+}
+
+[data-bs-theme="dark"] .tz-pills a.router-link-active {
+  color: #fff;
+}
+
+[data-bs-theme="dark"] .tz-btn {
+  background: #2c2f34;
+  border-color: #363a40;
+  color: #e4e6ea;
+}
+
+[data-bs-theme="dark"] .text-info,
+[data-bs-theme="dark"] .link-info {
+  color: #a9d4ff !important;
+}
+
+[data-bs-theme="dark"] .tz-footer {
+  background: #202226;
+  border-color: #363a40;
+  color: #c9ced6;
 }

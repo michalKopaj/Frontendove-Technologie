@@ -16,15 +16,5 @@ const totalPrizeMoney=computed(()=>{
   return sum
 })
 
-const surfaces = computed(() => {
-    const list = []
-    for (const tournament of tournaments.value) {
-      if (!list.includes(tournament.surface)) {
-        list.push(tournament.surface)
-      }
-    }
-    return list
-  })
-
-  return {tournaments,tournamentCount,totalPrizeMoney,surfaces}
+  return {tournaments,tournamentCount,totalPrizeMoney}
 })

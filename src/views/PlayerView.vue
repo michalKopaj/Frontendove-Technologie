@@ -29,7 +29,7 @@ function goBack()
         <div v-if="player">
          <div class="card bg-primary-subtle border-0 mb-4">
              <div class="card-body p-4">
-                <span class="badge text-big-info">{{player.tour}}</span>
+                <span class="badge text-bg-info">{{player.tour}}</span>
                 <h1 class="mt-2 mb-1">{{player.name}}</h1>
                 <p class="text-muted">{{player.country}} narodeny {{ new Date(player.birth_date).toLocaleDateString('sk-SK') }}</p>
                 <p class="mb-0">{{ player.bio }}</p>

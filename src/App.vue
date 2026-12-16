@@ -11,5 +11,3 @@ import AppFooter from "@/components/AppFooter.vue";
     </main>
     <AppFooter />   
 </template>
-
-<style scoped></style>

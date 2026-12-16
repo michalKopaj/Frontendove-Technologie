@@ -9,9 +9,9 @@ const status = computed(() => {
   if (today < props.tournament.start_date) {
     return 'Pripravuje sa'
   } else if (today > props.tournament.end_date) {
-    return 'Odohrany'
+    return 'Odohraný'
   } else {
-    return 'Prave prebieha'
+    return 'Práve prebieha'
   }
 })
 function formatDate(date) {
