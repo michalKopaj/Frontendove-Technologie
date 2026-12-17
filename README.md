@@ -1,13 +1,14 @@
 # tennis-vue
 
 This template should help get you started developing with Vue 3 in Vite.
+
 ## Technológie
 
-- Vue 3 (Composition API, `<script setup>`)
-- Vue Router (hash history kvôli GitHub Pages)
-- Pinia (state management)
-- Bootstrap 5 (téma Bootswatch Cerulean)
-- localStorage (správy z kontaktu a tmavý režim)
+- Vue 3
+- Vue Router
+- Pinia
+- Bootstrap 5
+- localStorage
 
 ## Recommended Browser Setup
 
@@ -30,7 +31,6 @@ Odoslané správy vidí len admin. Stačí k adrese kontaktu pridať `?user=1`:
 V admin pohľade je zoznam všetkých správ, ich počet a tlačidlo na vymazanie.
 
 > Ide o simuláciu admina (projekt nemá backend ani prihlasovanie). Správy sú uložené v localStorage, takže admin vidí len správy odoslané z rovnakého prehliadača.
-
 
 ## Spustenie projektu
 
